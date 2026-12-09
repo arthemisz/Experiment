@@ -1,6 +1,5 @@
-# Telebirr Flutter Mobile App
+# Telebirr Flutter Mobile App Reverse enginnered
 
-An authentic, feature-rich clone of the **Telebirr** mobile money application developed with Flutter, ready to be built into an Android APK.
 
 ---
 
