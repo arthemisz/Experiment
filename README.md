@@ -3,7 +3,7 @@
 
 ---
 
-## 📱 Features Included
+##  Features Included
 
 1. **Authentication & Security**:
    - Ethiopian phone number login (`+251 9...`).
